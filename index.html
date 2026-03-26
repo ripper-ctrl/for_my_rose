@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div id="floaters"></div>
+    <div class="hero-content">
+      <div class="hero-emoji">🎂</div>
+      <p class="hero-sub">Happy Birthday</p>
+      <h1>To the Most <em class="text-gradient-gold">Beautiful</em> Girl</h1>
+      <p class="hero-desc">Today we celebrate you — your smile, your laughter, and everything that makes you so incredibly special. 💕</p>
+      <a href="#gallery" class="hero-btn">❤️ See Your Memories</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <div class="section-header reveal">
+      <p class="section-tag">Memories</p>
+      <h2 class="section-title">Our Favorite <em class="text-gradient-gold">Moments</em></h2>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="section videos-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Videos</p>
+      <h2 class="section-title">Short <em class="text-gradient-gold">Clips</em></h2>
+    </div>
+    <div class="videos-grid" id="videosGrid"></div>
+  </section>
+
+  <!-- WISHES -->
+  <section class="section wishes">
+    <div id="stars"></div>
+    <div class="wishes-body reveal">
+      <div class="wishes-heart">❤️</div>
+      <h2 class="section-title">Birthday <em class="text-gradient-gold">Wishes</em></h2>
+      <br>
+      <p>On this special day, I want you to know how much you mean to the world. Your smile lights up every room, your laugh is contagious, and your heart is pure gold. 💛</p>
+      <p>May this year bring you endless joy, new adventures, and all the love you truly deserve. You are one in a million!</p>
+      <p class="sign-off">Happy Birthday, beautiful! 🌹</p>
+    </div>
+  </section>
+
+  <footer>Made with <span>❤️</span> just for you</footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
